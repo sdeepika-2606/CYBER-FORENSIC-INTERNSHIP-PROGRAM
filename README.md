@@ -250,8 +250,17 @@ I look forward to applying these concepts in future cybersecurity and digital fo
 
 ---
 
-\<p align="center">   \<strong>Deepika S\</strong>\<br>   Cybersecurity Student | Digital Forensics Enthusiast \</p>
 
-\<p align="center">   \<a href="[https://github.com/sdeepika-2606](https://github.com/sdeepika-2606)">GitHub Profile\</a> ·   \<a href="[https://github.com/sdeepika-2606/CYBER-FORENSIC-INTERNSHIP-PROGRAM](https://github.com/sdeepika-2606/CYBER-FORENSIC-INTERNSHIP-PROGRAM)">Project Repository\</a> \</p>
+<p align="center">
+  <strong>Deepika S</strong><br>
+  Cybersecurity Student | Digital Forensics Enthusiast
+</p>
 
-\<p align="center">   \<em>Learning. Investigating. Securing Digital Evidence.\</em> \</p>
+<p align="center">
+  <a href="https://github.com/sdeepika-2606">GitHub Profile</a> ·
+  <a href="https://github.com/sdeepika-2606/CYBER-FORENSIC-INTERNSHIP-PROGRAM">Project Repository</a>
+</p>
+
+<p align="center">
+  <em>Learning. Investigating. Securing Digital Evidence.</em>
+</p>
