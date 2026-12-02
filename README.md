@@ -1,24 +1,24 @@
 # CYBER-FORENSIC-INTERNSHIP-PROGRAM
-&#x20;\<p align="center">
-&#x20; \<img src="Logo.jpg" alt="LEGILOOM Logo" width="180">
-\</p>
 
-\<h1 align="center">CYBER FORENSICS INTERNSHIP PROGRAM\</h1>
+<p align="center">
+  <img src="https://github.com/sdeepika-2606/CYBER-FORENSIC-INTERNSHIP-PROGRAM/raw/refs/heads/main/Logo.jpg" alt="LEGILOOM Logo" width="180">
+</p>
 
-\<p align="center">
-&#x20; \<strong>LEGILOOM | Ministry of MSME, Government of India\</strong>
-\</p>
+<h1 align="center">CYBER FORENSICS INTERNSHIP PROGRAM</h1>
 
-\<p align="center">
-&#x20; \<em>A Platform that Weaves Legal Knowledge into Clarity\</em>
-\</p>
+<p align="center">
+  <strong>LEGILOOM | Ministry of MSME, Government of India</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Internship-Completed-success?style=for-the-badge](https://img.shields.io/badge/Internship-Completed-success?style=for-the-badge)" alt="Internship Completed">
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Cyber%20Forensics-blue?style=for-the-badge](https://img.shields.io/badge/Domain-Cyber%20Forensics-blue?style=for-the-badge)" alt="Cyber Forensics">
-&#x20; \<img src="[https://img.shields.io/badge/Duration-01--30%20November%202026-orange?style=for-the-badge](https://img.shields.io/badge/Duration-01--30%20November%202026-orange?style=for-the-badge)" alt="Duration">
-\</p>
+<p align="center">
+  <em>A Platform that Weaves Legal Knowledge into Clarity</em>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Internship-Completed-success?style=for-the-badge" alt="Internship Completed">
+  <img src="https://img.shields.io/badge/Domain-Cyber%20Forensics-blue?style=for-the-badge" alt="Cyber Forensics">
+  <img src="https://img.shields.io/badge/Duration-01--30%20November%202026-orange?style=for-the-badge" alt="Duration">
+</p>
 ---
 
 ## 📌 About the Internship
