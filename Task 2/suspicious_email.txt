@@ -1,0 +1,36 @@
+FROM:
+IT Support Desk <admin-support@northbridge-portal-security.test>
+
+TO:
+Elena Rostova <erostova@northbridge.test>
+
+DATE:
+14 October 2026, 08:42 AM (EDT)
+
+REPLY-TO:
+credentials-collector@secure-auth-hub.test
+
+SUBJECT:
+[URGENT] Immediate Verification of Institutional SSO Account
+
+SOURCE IP:
+203.0.113.55
+
+LINK:
+https://sso-verify.northbridge-portal-security.test/login?user=erostova
+
+MESSAGE BODY:
+
+Dear Dr. Elena Rostova,
+
+Our IT Support Desk is performing a mandatory security update for all research staff accounts.
+
+Your institutional account access will be suspended within 2 hours unless you verify your credentials immediately at the link below:
+
+https://sso-verify.northbridge-portal-security.test/login?user=erostova
+
+If you do not complete this verification, all research server access will be permanently locked.
+
+Sincerely,
+Northbridge IT Support Desk
+Helpdesk Ref: #SEC-99201
